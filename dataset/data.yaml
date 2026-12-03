@@ -1,0 +1,13 @@
+# Ultralytics YOLO Dataset Configuration for 6-Class Real-Time Detection
+path: dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: person
+  1: bicycle
+  2: car
+  3: mobile
+  4: bus
+  5: motorcycle

@@ -1,0 +1,7 @@
+Model,Image,Detections
+YOLO11n,bicycle.jpg,bicycle:0.897
+YOLO11n,bus.jpg,bus:0.832
+YOLO11n,car.jpg,car:0.906; person:0.289
+YOLO11n,mobile.jpg,car:0.634
+YOLO11n,motorcycle.jpg,motorcycle:0.885
+YOLO11n,person.jpg,person:0.923

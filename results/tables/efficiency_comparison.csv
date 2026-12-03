@@ -1,0 +1,5 @@
+Model,Parameters_M,GFLOPs,Inference_ms_per_image,Approx_FPS
+YOLO11n,2.583,6.4,10.6,94.34
+YOLO11s,9.415,21.4,15.4,64.94
+YOLO26n,2.376,5.3,10.8,92.59
+YOLO26s,9.468,20.8,16.8,59.52

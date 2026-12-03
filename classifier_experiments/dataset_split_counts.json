@@ -1,0 +1,47 @@
+{
+  "per_class": {
+    "bicycle": {
+      "train": 1199,
+      "val": 124,
+      "test": 139,
+      "total": 1462
+    },
+    "bus": {
+      "train": 846,
+      "val": 110,
+      "test": 95,
+      "total": 1051
+    },
+    "car": {
+      "train": 3411,
+      "val": 492,
+      "test": 422,
+      "total": 4325
+    },
+    "mobile": {
+      "train": 760,
+      "val": 91,
+      "test": 84,
+      "total": 935
+    },
+    "motorcycle": {
+      "train": 1369,
+      "val": 154,
+      "test": 123,
+      "total": 1646
+    },
+    "person": {
+      "train": 11987,
+      "val": 1471,
+      "test": 1370,
+      "total": 14828
+    }
+  },
+  "summary": {
+    "class": "Total",
+    "train": 19572,
+    "val": 2442,
+    "test": 2233,
+    "total": 24247
+  }
+}
